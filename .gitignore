@@ -1,0 +1,56 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+*.egg
+
+# PyInstaller
+*.spec.bak
+dist/
+build/
+
+# Database (user data — don't commit)
+*.db
+*.sqlite
+*.sqlite3
+
+# Crash logs
+crash_log.txt
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+.Spotlight-V100
+.Trashes
+*.app
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# PyCharm
+.idea/
+
+# Environment variables
+.env
+.env.local
+
+# Byte-compiled
+*.pyc
+
+# Distribution
+*.dmg
+*.pkg
+*.zip
